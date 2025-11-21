@@ -1,0 +1,2 @@
+Flask==X.X.X
+gunicorn==Y.Y.Y
